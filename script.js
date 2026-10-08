@@ -1,0 +1,5 @@
+document.addEventListener('DOMContentLoaded',()=>{
+const menu=document.querySelector('button[aria-label="Open menu"]');
+if(menu)menu.addEventListener('click',()=>{const nav=document.querySelector('.navigation-row');if(nav){const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));nav.classList.toggle('is-open',!open);nav.style.display=open?'':'block';}});
+document.querySelectorAll('form').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;let notice=form.querySelector('[role="status"]');if(!notice){notice=document.createElement('p');notice.setAttribute('role','status');notice.className='form-notice';form.appendChild(notice);}notice.textContent='Your enquiry has not been sent. The department’s official email is awaiting confirmation. Please use the university website to contact admissions.';}));
+});
