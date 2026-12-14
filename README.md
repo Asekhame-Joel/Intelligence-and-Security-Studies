@@ -53,3 +53,4 @@ Point the web server's document root at the `public/` folder, set `APP_ENV=produ
 ```bash
 php artisan test
 ```
+# department-of-Intelligence-and-Security-Studies
